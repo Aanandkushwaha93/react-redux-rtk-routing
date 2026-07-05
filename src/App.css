@@ -1,0 +1,14 @@
+body {
+  background: gray;
+}
+
+.grid {
+  display: grid;
+  margin: 12px;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.content {
+    font-size: larger;
+}
