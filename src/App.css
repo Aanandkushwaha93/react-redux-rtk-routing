@@ -12,3 +12,70 @@ body {
 .content {
     font-size: larger;
 }
+body{
+    background:#f5f7fb;
+}
+
+.cart-container{
+    background:#fff;
+}
+
+.product-img{
+    width:110px;
+    height:110px;
+    object-fit:cover;
+    border-radius:12px;
+    background:#f8f9fa;
+    border:1px solid #ddd;
+}
+
+.cart-item{
+    transition:.3s;
+    border-radius:15px;
+}
+
+.cart-item:hover{
+    transform:translateY(-3px);
+    box-shadow:0 15px 35px rgba(0,0,0,.08)!important;
+}
+
+.price-box{
+    background:#f8f9fa;
+    padding:15px 25px;
+    border-radius:12px;
+}
+
+.cart-footer{
+    border-top:2px dashed #ddd;
+    padding-top:25px;
+}
+
+.btn-outline-danger{
+    transition:.3s;
+}
+
+.btn-outline-danger:hover{
+    transform:scale(1.05);
+}
+
+@media(max-width:768px){
+
+.card-body{
+    flex-direction:column;
+    text-align:center;
+}
+
+.product-img{
+    margin-bottom:15px;
+}
+
+.btn-outline-danger{
+    margin-top:20px;
+    width:100%;
+}
+
+.cart-footer{
+    flex-direction:column;
+    gap:15px;
+}
+}

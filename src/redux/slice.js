@@ -14,6 +14,9 @@ const addToCart = createSlice({
             const cartData = state.items.filter(item => item.id != action.payload.id);
             state.items= cartData;
             localStorage.setItem('cart',JSON.stringify(cartData))
+        },
+        clearAllItems:(state)=>{
+            state.items = [];
         }
     }
 })
