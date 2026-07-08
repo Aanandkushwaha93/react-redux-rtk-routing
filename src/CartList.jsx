@@ -12,7 +12,7 @@ function CartList() {
         setcartItems(cartSelector);
     }, [cartSelector]);
     const totalPrice = cartItems.reduce(
-        (sum, item) => sum + item.price,
+        (sum, item) => item.quantity ? sum + item.price * item.quantity : sum + item.price,
         0
     );
     const handleOrederPlaced = () => {
@@ -20,7 +20,16 @@ function CartList() {
         alert('Order placed ')
         dispatch(clearAllItems());
         navigate("/")
-        
+
+    }
+    const manageQuantity = (id, q) => {
+        console.log(id, q)
+        let quantity = parseInt(q) > 1 ? parseInt(q) : 1;
+        const cardTempItems = cartSelector.map((item) => {
+            return item.id == id ? { ...item, quantity } : item
+        })
+        console.log(cardTempItems[0]);
+        setcartItems(cardTempItems);
     }
     return (
         <div className="container py-5">
@@ -72,9 +81,12 @@ function CartList() {
                                             <p className="text-muted mb-2">
                                                 {item.brand}
                                             </p>
-                                            <span className="badge bg-success">
-                                                ${item.price}
-                                            </span>
+                                            <div className="d-flex gap-2 align-items-center ">
+                                                <span className="badge bg-success">
+                                                    ${(item.quantity ? item.price * item.quantity : item.price).toFixed(2)}
+                                                </span>
+                                                <input placeholder="Quantity here." className="w-50" type="number" value={item.quantity?item.quantity:1} onChange={(e) => manageQuantity(item.id, e.target.value)} />
+                                            </div>
                                         </div>
                                     </div>
 
