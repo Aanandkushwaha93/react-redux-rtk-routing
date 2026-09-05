@@ -18,13 +18,11 @@ function Header() {
                                     HOME
                                 </Link>
                             </li>
-
                             <li className="nav-item">
                                 <Link className="nav-link" to="/products">
                                     PRODUCTS
                                 </Link>
                             </li>
-
                             <li className="nav-item">
                                 <Link className="nav-link" to="/categories">
                                     CATEGORY
