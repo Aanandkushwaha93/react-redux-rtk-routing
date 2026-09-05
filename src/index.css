@@ -1,0 +1,97 @@
+.logo {
+    width: 98px;
+}
+
+.nav-link {
+    font-weight: bold;
+    color: #d21c73;
+}
+
+.nav-link:hover {
+    font-weight: bold;
+    color: #d21c73 !important;
+}
+
+.search-box {
+    width: 210px;
+    height: 38px;
+    background: rgb(255, 253, 253);
+    border: 1px solid #ced4da;
+    border-radius: 23px;
+    color: white;
+    padding: 0 14px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #e6007e;
+    box-shadow: 0 0 0 2px rgba(230, 0, 126, 0.15);
+}
+.navbar-search-button {
+    height: 38px;
+
+    padding: 0 18px;
+
+    border: 1px solid #e6007e;
+    border-radius: 5px;
+
+    background: transparent;
+    color: #e6007e;
+
+    font-size: 14px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}.navbar-search-button:hover {
+    background: #b80567;
+    color: white;
+}
+.cart-badge {
+    min-width: 28px;
+    height: 28px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-left: 22px;
+
+    background: #d21c73 ;
+    color: white;
+
+    border-radius: 5px;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+.card{
+
+    border: 1px solid #d21c73;
+    
+}
+
+.cart-btn {
+  background: linear-gradient(135deg, #ff2d95, #ff5caf);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-weight: 600;
+  cursor: pointer;
+
+  clip-path: polygon(
+    8px 0,
+    100% 0,
+    calc(100% - 8px) 100%,
+    0 100%
+  );
+
+  transition: 0.3s ease;
+}
+
+.cart-btn:hover {
+  background: linear-gradient(135deg, #ff5caf, #ff2d95);
+  transform: scale(1.05);
+  box-shadow: 0 0 18px rgba(255, 45, 149, 0.6);
+}

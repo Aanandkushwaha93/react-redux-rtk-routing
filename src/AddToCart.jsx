@@ -7,7 +7,7 @@ function AddToCart() {
   return (
     <div>
       <Link className="nav-link active" to={'/cart'} >
-        <h5><span className="badge bg-secondary ms-3">{cardSelector.length ? cardSelector.length : 0}</span></h5>
+        <h5 className='mb-0'><span className="cart-badge ms-3 ">{cardSelector.length ? cardSelector.length : 0}</span></h5>
       </Link>
     </div>
   )
